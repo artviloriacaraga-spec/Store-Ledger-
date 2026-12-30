@@ -1,0 +1,6 @@
+{
+  "name": "StoreLedger",
+  "description": "Your Store's Digital Utang Notebook — simple credit, debt, and payment tracking for sari-sari stores and neighborhood retail businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
